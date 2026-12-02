@@ -1,0 +1,65 @@
+{
+  "discounts": [
+    {
+      "id": "annual-plan",
+      "priority": 100,
+      "percent": "15",
+      "min_amount": "500",
+      "categories": [
+        "subscription"
+      ],
+      "exclusive_group": "subscription-offer"
+    },
+    {
+      "id": "festival-offer",
+      "priority": 80,
+      "percent": "10",
+      "min_amount": "0",
+      "categories": [
+        "*"
+      ]
+    },
+    {
+      "id": "loyal-reader",
+      "priority": 40,
+      "percent": "5",
+      "min_amount": "1000",
+      "categories": [
+        "subscription"
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "code": "GUJARAT20",
+      "percent": "20",
+      "min_amount": "100",
+      "categories": [
+        "subscription",
+        "digital"
+      ],
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    }
+  ],
+  "gst_slabs": [
+    {
+      "categories": [
+        "subscription"
+      ],
+      "rate": "18"
+    },
+    {
+      "categories": [
+        "digital"
+      ],
+      "rate": "18"
+    },
+    {
+      "categories": [
+        "print"
+      ],
+      "rate": "5"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_bad_date_format_rejected (test_pricing_engine.PricingEngineTests.test_bad_date_format_rejected) ... ok
+test_base_price_preserved (test_pricing_engine.PricingEngineTests.test_base_price_preserved) ... ok
+test_coupon_applied (test_pricing_engine.PricingEngineTests.test_coupon_applied) ... ok
+test_coupon_case_insensitive (test_pricing_engine.PricingEngineTests.test_coupon_case_insensitive) ... ok
+test_coupon_category_enforced (test_pricing_engine.PricingEngineTests.test_coupon_category_enforced) ... ok
+test_coupon_minimum_enforced (test_pricing_engine.PricingEngineTests.test_coupon_minimum_enforced) ... ok
+test_coupon_outside_validity_rejected (test_pricing_engine.PricingEngineTests.test_coupon_outside_validity_rejected) ... ok
+test_coupon_valid_on_end_date (test_pricing_engine.PricingEngineTests.test_coupon_valid_on_end_date) ... ok
+test_coupon_valid_on_start_date (test_pricing_engine.PricingEngineTests.test_coupon_valid_on_start_date) ... ok
+test_decimal_rounding_half_up (test_pricing_engine.PricingEngineTests.test_decimal_rounding_half_up) ... ok
+test_discount_never_negative (test_pricing_engine.PricingEngineTests.test_discount_never_negative) ... ok
+test_exclusive_group_blocks_second_offer (test_pricing_engine.PricingEngineTests.test_exclusive_group_blocks_second_offer) ... ok
+test_gst_digital_slab (test_pricing_engine.PricingEngineTests.test_gst_digital_slab) ... ok
+test_gst_is_decimal (test_pricing_engine.PricingEngineTests.test_gst_is_decimal) ... ok
+test_gst_print_slab (test_pricing_engine.PricingEngineTests.test_gst_print_slab) ... ok
+test_indian_format_lakh (test_pricing_engine.PricingEngineTests.test_indian_format_lakh) ... ok
+test_indian_format_small (test_pricing_engine.PricingEngineTests.test_indian_format_small) ... ok
+test_invalid_json_rejected (test_pricing_engine.PricingEngineTests.test_invalid_json_rejected) ... ok
+test_invalid_price_rejected (test_pricing_engine.PricingEngineTests.test_invalid_price_rejected) ... ok
+test_invalid_rule_percentage_rejected (test_pricing_engine.PricingEngineTests.test_invalid_rule_percentage_rejected) ... ok
+test_negative_price_rejected (test_pricing_engine.PricingEngineTests.test_negative_price_rejected) ... ok
+test_non_finite_price_rejected (test_pricing_engine.PricingEngineTests.test_non_finite_price_rejected) ... ok
+test_output_currency (test_pricing_engine.PricingEngineTests.test_output_currency) ... ok
+test_rule_loader_missing_file (test_pricing_engine.PricingEngineTests.test_rule_loader_missing_file) ... ok
+test_stacked_general_discount (test_pricing_engine.PricingEngineTests.test_stacked_general_discount) ... ok
+test_subscription_discount_amount (test_pricing_engine.PricingEngineTests.test_subscription_discount_amount) ... ok
+test_subscription_priority_first (test_pricing_engine.PricingEngineTests.test_subscription_priority_first) ... ok
+test_total_equals_taxable_plus_gst (test_pricing_engine.PricingEngineTests.test_total_equals_taxable_plus_gst) ... ok
+test_unknown_category_without_gst_rejected (test_pricing_engine.PricingEngineTests.test_unknown_category_without_gst_rejected) ... ok
+test_unknown_coupon_rejected (test_pricing_engine.PricingEngineTests.test_unknown_coupon_rejected) ... ok
+test_zero_price (test_pricing_engine.PricingEngineTests.test_zero_price) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.006s
+
+OK
