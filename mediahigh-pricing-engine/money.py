@@ -30,6 +30,3 @@ def format_inr(value: Decimal) -> str:
         whole = ",".join(groups + [last_three])
     return f"{sign}₹{whole}.{fraction}"
 
-print(amount("1234.567"))
-print(format_inr(Decimal("123456.78")))
-print(format_inr(Decimal("5000")))
